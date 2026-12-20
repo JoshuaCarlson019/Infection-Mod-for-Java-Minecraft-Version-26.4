@@ -1,4 +1,4 @@
-# Infection Mod for Java Minecraft 26.3
+# Infection Mod for Java Minecraft 26.4
 
 A mod that lets you run infection games in minecraft
 
@@ -9,18 +9,26 @@ Infection is a game where one person starts off infected and has to kill the oth
 # Download:
 
 ## v0.0.3
-[Download v0.0.3 Infection Mod]()
+[Download v0.0.3 Infection Mod 26.4]()
 
 ## v0.0.2
-[Download v0.0.2 Infection Mod](https://github.com/JoshuaCarlson019/Infection-Mod-for-Java-Minecraft-Version-26.3/releases/download/v0.0.2/infection-0.0.2.jar)
+[Download v0.0.2 Infection Mod 26.3](https://github.com/JoshuaCarlson019/Infection-Mod-for-Java-Minecraft-Version-26.3/releases/download/v0.0.2/infection-0.0.2.jar)
 
 ## v0.0.1 
-[Download v0.0.1 Infection Mod](https://github.com/JoshuaCarlson019/Infection-Mod-for-Java-Minecraft-Version-26.3/releases/download/v0.0.1/infection-0.0.1.jar)
+[Download v0.0.1 Infection Mod 26.3](https://github.com/JoshuaCarlson019/Infection-Mod-for-Java-Minecraft-Version-26.3/releases/download/v0.0.1/infection-0.0.1.jar)
 
-# Current Version
+# Versions
+## v0.0.3
+Updated to Minecraft version 26.4
+
 ## v0.0.2
-
 Includes Basic Infection or Infection with zombies
+
+## v0.0.1
+Has a hunger system that kinda sucked
+
+# Description
+
 ## Types
 
 ### Basic infection 
@@ -95,7 +103,7 @@ Fabric API: fabric-api-0.165.0+26.3
 
 Link: https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/9295874
 
-Minecraft version: 26.3
+Minecraft version: 26.4 for v0.0.3 otherwise 26.3
 
 # Setup 
 
