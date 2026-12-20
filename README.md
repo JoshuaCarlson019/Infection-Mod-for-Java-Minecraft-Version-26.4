@@ -8,6 +8,9 @@ Infection is a game where one person starts off infected and has to kill the oth
 
 # Download:
 
+## v0.0.3
+[Download v0.0.3 Infection Mod]()
+
 ## v0.0.2
 [Download v0.0.2 Infection Mod](https://github.com/JoshuaCarlson019/Infection-Mod-for-Java-Minecraft-Version-26.3/releases/download/v0.0.2/infection-0.0.2.jar)
 
