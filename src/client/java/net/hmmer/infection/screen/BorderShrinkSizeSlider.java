@@ -17,7 +17,7 @@ public class BorderShrinkSizeSlider extends AbstractSliderButton {
 
     // Border size → 0..1
     private static double toSliderValue(double size) {
-        return Mth.clamp((size - BorderSettings.MIN_SHRINK_SIZE)
+        return Math.clamp((size - BorderSettings.MIN_SHRINK_SIZE)
                 / (BorderSettings.MAX_SHRINK_SIZE - BorderSettings.MIN_SHRINK_SIZE), 0.0, 1.0);
     }
 

@@ -14,6 +14,9 @@ import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.permissions.Permission;
+import net.minecraft.server.permissions.PermissionCheck;
+import net.minecraft.server.permissions.PermissionProviderCheck;
 import net.minecraft.server.permissions.Permissions;
 
 import javax.swing.*;
@@ -29,8 +32,7 @@ public class ModCommands {
     public static void registerCommands() {
         Infection.LOGGER.info("Registering commands for " + Infection.MOD_ID);
 
-        Predicate<CommandSourceStack> isOp = source ->
-                source.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER);
+        PermissionCheck isOp = new PermissionCheck.Require(Permissions.COMMANDS_GAMEMASTER);
 
         CommandRegistrationCallback.EVENT.register((dispatcher,
                                                     buildContext, selection) -> {
@@ -92,14 +94,14 @@ public class ModCommands {
                                 return 1;
                             }))
                     .then(Commands.literal("menu")
-                            .requires(isOp)
+                            .requires(Commands.hasPermission(isOp))
                             .executes(context -> {
                                 ServerPlayer player = context.getSource().getPlayerOrException();
                                 ServerPlayNetworking.send(player, OpenMenuPayload.INSTANCE);
                                 return 1;
                             }))
                     .then(Commands.literal("start")
-                            .requires(isOp)
+                            .requires(Commands.hasPermission(isOp))
                             .executes(context -> {
                                 CommandSourceStack source = context.getSource();
 
@@ -135,7 +137,7 @@ public class ModCommands {
                                             return 1;
                                         }))))
                     .then(Commands.literal("stop")
-                            .requires(isOp)
+                            .requires(Commands.hasPermission(isOp))
                             .executes(context -> {
                                 CommandSourceStack source = context.getSource();
 
